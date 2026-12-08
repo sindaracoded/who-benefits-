@@ -1,0 +1,1895 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+>
+
+<title>Policy Lab — Who Benefits?</title>
+
+<link
+    rel="stylesheet"
+    href="css/style.css"
+>
+
+<!-- Supabase -->
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+<!-- Chart.js -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
+
+</head>
+
+<body>
+
+<div class="site">
+
+<!-- =====================================================
+     TOP BANNER
+====================================================== -->
+
+<div class="announcement">
+
+    ✦ LIVE POLICY EXPERIMENT
+    / ANONYMOUS DATASET
+    / 2026 ✦
+
+</div>
+
+
+<!-- =====================================================
+     HEADER
+====================================================== -->
+
+<header class="site-header">
+
+    <a
+        href="index.html"
+        class="logo"
+    >
+        Who Benefits?
+    </a>
+
+
+    <nav class="main-nav">
+
+        <a
+            href="index.html"
+            class="nav-pill"
+        >
+            Home
+        </a>
+
+        <a
+            href="simulation.html"
+            class="nav-pill"
+        >
+            Simulation
+        </a>
+
+        <a
+            href="policy-lab.html"
+            class="nav-pill active"
+        >
+            Policy Lab
+        </a>
+
+    
+
+        <a
+            href="about.html"
+            class="nav-pill"
+        >
+            About
+        </a>
+
+    </nav>
+
+</header>
+
+
+<!-- =====================================================
+     PAGE
+====================================================== -->
+
+<main class="policy-lab-page">
+
+
+    <!-- =================================================
+         HERO
+    ================================================== -->
+
+    <section class="lab-hero">
+
+        <div class="lab-hero-top">
+
+            <span class="pill blue">
+                DATASET / LIVE
+            </span>
+
+            <span class="lab-code">
+                WB-PL / 001
+            </span>
+
+        </div>
+
+
+        <div class="lab-hero-content">
+
+            <div>
+
+                <div class="section-number">
+                    POLICY LAB / 01
+                </div>
+
+                <h1>
+                    What are
+                    people choosing?
+                </h1>
+
+            </div>
+
+
+            <div class="lab-hero-description">
+
+                <p>
+                    Every completed simulation contributes
+                    an anonymous observation to this
+                    experiment.
+                </p>
+
+                <p>
+                    As the dataset grows, collective
+                    decisions become visible.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="hero-line">
+
+            <span>
+                LIVE EXPERIMENT
+            </span>
+
+            <span>
+                SCROLL TO EXPLORE ↓
+            </span>
+
+        </div>
+
+    </section>
+
+
+    <!-- =================================================
+         PARTICIPATION COUNTER
+    ================================================== -->
+
+    <section class="counter-section">
+
+        <div class="counter-label">
+
+            <span class="pill pink">
+                PARTICIPATION
+            </span>
+
+            <span>
+                ANONYMOUS / AGGREGATED
+            </span>
+
+        </div>
+
+
+        <div class="counter-display">
+
+            <div>
+
+                <span class="counter-prefix">
+                    N =
+                </span>
+
+                <strong id="participantCount">
+                    …
+                </strong>
+
+            </div>
+
+
+            <div class="live-status">
+
+                <span class="live-dot"></span>
+
+                LIVE DATASET
+
+            </div>
+
+        </div>
+
+
+        <div class="counter-bottom">
+
+            <p>
+                Number of completed policy
+                simulations contributing to
+                the experiment.
+            </p>
+
+            <span>
+                NO NAMES · NO EMAILS · NO PERSONAL DATA
+            </span>
+
+        </div>
+
+    </section>
+
+
+    <!-- =================================================
+         KEY NUMBERS
+    ================================================== -->
+
+    <section class="numbers-section">
+
+        <div class="numbers-heading">
+
+            <div class="section-number">
+                CURRENT SNAPSHOT
+            </div>
+
+            <p>
+                Average allocation across
+                all recorded decisions.
+            </p>
+
+        </div>
+
+
+        <div class="numbers-grid">
+
+
+            <div class="number-card education">
+
+                <span>
+                    01 / EDUCATION
+                </span>
+
+                <strong id="averageEducation">
+                    —
+                </strong>
+
+                <small>
+                    AVG. ALLOCATION
+                </small>
+
+            </div>
+
+
+            <div class="number-card healthcare">
+
+                <span>
+                    02 / HEALTHCARE
+                </span>
+
+                <strong id="averageHealthcare">
+                    —
+                </strong>
+
+                <small>
+                    AVG. ALLOCATION
+                </small>
+
+            </div>
+
+
+            <div class="number-card infrastructure">
+
+                <span>
+                    03 / INFRASTRUCTURE
+                </span>
+
+                <strong id="averageInfrastructure">
+                    —
+                </strong>
+
+                <small>
+                    AVG. ALLOCATION
+                </small>
+
+            </div>
+
+
+            <div class="number-card cash">
+
+                <span>
+                    04 / CASH TRANSFERS
+                </span>
+
+                <strong id="averageCash">
+                    —
+                </strong>
+
+                <small>
+                    AVG. ALLOCATION
+                </small>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =================================================
+         SECONDARY INSIGHTS
+    ================================================== -->
+
+    <section class="secondary-grid">
+
+        <div class="mini-stat">
+
+            <span>
+                MOST FUNDED POLICY
+            </span>
+
+            <strong id="largestPolicy">
+                —
+            </strong>
+
+        </div>
+
+
+        <div class="mini-stat">
+
+            <span>
+                BALANCED DECISIONS
+            </span>
+
+            <strong id="balancedChoices">
+                —
+            </strong>
+
+        </div>
+
+
+        <div class="mini-stat">
+
+            <span>
+                DATASET STATUS
+            </span>
+
+            <strong id="lastUpdated">
+                LOADING
+            </strong>
+
+        </div>
+
+    </section>
+
+
+    <!-- =================================================
+         VISUAL DATA
+    ================================================== -->
+
+    <section class="visual-section">
+
+        <div class="visual-heading">
+
+            <div>
+
+                <div class="section-number">
+                    POLICY LAB / 02
+                </div>
+
+                <h2>
+                    Where does
+                    the money go?
+                </h2>
+
+            </div>
+
+            <p>
+                Two views of the same
+                collective dataset.
+            </p>
+
+        </div>
+
+
+        <div class="visual-grid">
+
+
+            <!-- ALLOCATION CHART -->
+
+            <article class="visual-card">
+
+                <div class="visual-card-header">
+
+                    <span class="pill blue">
+                        DISTRIBUTION
+                    </span>
+
+                    <span>
+                        % OF BUDGET
+                    </span>
+
+                </div>
+
+
+                <div class="visual-title">
+                    Average allocation
+                </div>
+
+
+                <p>
+                    How participants divide the
+                    available budget between four
+                    competing interventions.
+                </p>
+
+
+                <div
+                    class="chart-wrapper"
+                    style="position:relative;height:360px;"
+                >
+
+                    <canvas id="allocationChart"></canvas>
+
+                </div>
+
+            </article>
+
+
+            <!-- PREFERENCE CHART -->
+
+            <article class="visual-card">
+
+                <div class="visual-card-header">
+
+                    <span class="pill lime">
+                        PREFERENCE
+                    </span>
+
+                    <span>
+                        LARGEST SHARE
+                    </span>
+
+                </div>
+
+
+                <div class="visual-title">
+                    What wins?
+                </div>
+
+
+                <p>
+                    The intervention selected as
+                    the largest allocation in
+                    completed simulations.
+                </p>
+
+
+                <div
+                    class="chart-wrapper"
+                    style="position:relative;height:360px;"
+                >
+
+                    <canvas id="preferenceChart"></canvas>
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- =================================================
+         AUTOMATIC ANALYSIS
+    ================================================== -->
+
+    <section class="analysis-section">
+
+        <div class="analysis-label">
+
+            <span class="pill pink">
+                ✦ AUTOMATIC ANALYSIS
+            </span>
+
+            <span>
+                GENERATED FROM CURRENT DATA
+            </span>
+
+        </div>
+
+
+        <div class="analysis-content">
+
+            <div class="analysis-heading">
+
+                <div class="section-number">
+                    POLICY LAB / 03
+                </div>
+
+                <h2>
+                    What is the
+                    dataset telling us?
+                </h2>
+
+            </div>
+
+
+            <div class="finding-card">
+
+                <div class="finding-top">
+
+                    <span>
+                        CURRENT FINDING
+                    </span>
+
+                    <span>
+                        AUTO / 01
+                    </span>
+
+                </div>
+
+
+                <h3 id="automaticFinding">
+                    Loading dataset...
+                </h3>
+
+
+                <p id="automaticExplanation">
+                    Connecting to the live
+                    policy experiment.
+                </p>
+
+
+                <div class="finding-footer">
+
+                    <span>
+                        DATA-DRIVEN SUMMARY
+                    </span>
+
+                    <span>
+                        ↗ UPDATED AUTOMATICALLY
+                    </span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =================================================
+         HOW TO READ
+    ================================================== -->
+
+    <section class="reading-section">
+
+        <div class="reading-heading">
+
+            <div class="section-number">
+                POLICY LAB / 04
+            </div>
+
+            <h2>
+                Read the
+                experiment.
+            </h2>
+
+            <p>
+                The dataset does not determine which
+                policy is "best." It shows how people
+                respond when they must make trade-offs.
+            </p>
+
+        </div>
+
+
+        <div class="reading-grid">
+
+            <article class="reading-card blue-card">
+
+                <span class="pill blue">
+                    01
+                </span>
+
+                <h3>
+                    Preferences
+                </h3>
+
+                <p>
+                    Which interventions receive
+                    the largest shares of the
+                    available budget?
+                </p>
+
+            </article>
+
+
+            <article class="reading-card pink-card">
+
+                <span class="pill pink">
+                    02
+                </span>
+
+                <h3>
+                    Trade-offs
+                </h3>
+
+                <p>
+                    What happens when spending
+                    increases in one area and
+                    falls somewhere else?
+                </p>
+
+            </article>
+
+
+            <article class="reading-card lime-card">
+
+                <span class="pill lime">
+                    03
+                </span>
+
+                <h3>
+                    Collective behaviour
+                </h3>
+
+                <p>
+                    Do individual decisions create
+                    recognizable patterns when
+                    viewed together?
+                </p>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- =================================================
+         DATA ETHICS
+    ================================================== -->
+
+    <section class="ethics-section">
+
+        <div class="ethics-heading">
+
+            <div class="section-number">
+                DATA ETHICS
+            </div>
+
+            <h2>
+                The experiment
+                is anonymous by design.
+            </h2>
+
+        </div>
+
+
+        <div class="ethics-grid">
+
+            <div class="ethics-card collected">
+
+                <span class="pill lime">
+                    COLLECTED
+                </span>
+
+                <h3>
+                    Simulation decisions.
+                </h3>
+
+                <ul>
+
+                    <li>
+                        POLICY ALLOCATIONS
+                    </li>
+
+                    <li>
+                        SIMULATION OUTCOMES
+                    </li>
+
+                    <li>
+                        AGGREGATE STATISTICS
+                    </li>
+
+                    <li>
+                        SIMULATION TIMESTAMP
+                    </li>
+
+                </ul>
+
+            </div>
+
+
+            <div class="ethics-card private">
+
+                <span class="pill pink">
+                    NOT COLLECTED
+                </span>
+
+                <h3>
+                    Personal identity.
+                </h3>
+
+                <ul>
+
+                    <li>
+                        NO NAMES
+                    </li>
+
+                    <li>
+                        NO EMAILS
+                    </li>
+
+                    <li>
+                        NO PHONE NUMBERS
+                    </li>
+
+                    <li>
+                        NO PERSONAL IDENTIFIERS
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =================================================
+         CTA
+    ================================================== -->
+
+    <section class="lab-cta">
+
+        <span class="pill blue">
+            CONTRIBUTE
+        </span>
+
+        <h2>
+            Make one
+            policy decision.
+        </h2>
+
+        <p>
+            Your decision becomes one anonymous
+            observation in a growing experiment
+            about how people think scarce public
+            resources should be distributed.
+        </p>
+
+        <a
+            href="simulation.html"
+            class="button"
+        >
+            Run The Simulation →
+        </a>
+
+    </section>
+
+
+</main>
+
+
+<!-- =====================================================
+     FOOTER
+====================================================== -->
+
+<footer class="site-footer">
+
+    <div class="footer-grid">
+
+        <div>
+
+            <div class="footer-logo">
+                Who Benefits?
+            </div>
+
+        </div>
+
+
+        <div>
+
+            <div class="footer-heading">
+                Explore
+            </div>
+
+            <div class="footer-links">
+
+                <a href="index.html">
+                    Home
+                </a>
+
+                <a href="simulation.html">
+                    Simulation
+                </a>
+
+                <a href="policy-lab.html">
+                    Policy Lab
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <div>
+
+            <div class="footer-heading">
+                Research
+            </div>
+
+            <div class="footer-links">
+
+                <a href="reality.html">
+                    Reality
+                </a>
+
+                <a href="model.html">
+                    Model
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <div>
+
+            <div class="footer-heading">
+                Project
+            </div>
+
+            <div class="footer-links">
+
+                <a href="about.html">
+                    About
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <div class="footer-bottom">
+
+        <span>
+            WHO BENEFITS? / 2026
+        </span>
+
+        <span>
+            ANONYMOUS EXPERIMENT
+            · NO PERSONAL DATA
+        </span>
+
+    </div>
+
+</footer>
+
+</div>
+
+<!-- =========================================================
+     POLICY LAB JAVASCRIPT
+     This is intentionally at the bottom of the page so all
+     HTML elements already exist when the script runs.
+========================================================= -->
+
+<script>
+
+    /* =====================================================
+       SUPABASE
+    ====================================================== */
+
+    const SUPABASE_URL =
+        "https://uzvrfcmuasxhjgnuzben.supabase.co";
+
+    const SUPABASE_KEY =
+        "sb_publishable_UvmG1ziHWz-RJMQXVoOaMQ_rEyfFmNq";
+
+    const db =
+        window.supabase.createClient(
+            SUPABASE_URL,
+            SUPABASE_KEY
+        );
+
+
+    /* =====================================================
+       ELEMENTS
+    ====================================================== */
+
+    const participantCount =
+        document.getElementById(
+            "participantCount"
+        );
+
+    const averageEducation =
+        document.getElementById(
+            "averageEducation"
+        );
+
+    const averageHealthcare =
+        document.getElementById(
+            "averageHealthcare"
+        );
+
+    const averageInfrastructure =
+        document.getElementById(
+            "averageInfrastructure"
+        );
+
+    const averageCash =
+        document.getElementById(
+            "averageCash"
+        );
+
+    const largestPolicy =
+        document.getElementById(
+            "largestPolicy"
+        );
+
+    const balancedChoices =
+        document.getElementById(
+            "balancedChoices"
+        );
+
+    const lastUpdated =
+        document.getElementById(
+            "lastUpdated"
+        );
+
+    const automaticFinding =
+        document.getElementById(
+            "automaticFinding"
+        );
+
+    const automaticExplanation =
+        document.getElementById(
+            "automaticExplanation"
+        );
+
+
+    /* =====================================================
+       CHART VARIABLES
+    ====================================================== */
+
+    let allocationChart = null;
+
+    let preferenceChart = null;
+
+
+    /* =====================================================
+       GET GLOBAL DATA FROM SUPABASE
+    ====================================================== */
+
+    async function loadPolicyData() {
+
+        lastUpdated.textContent =
+            "LOADING";
+
+
+        participantCount.textContent =
+            "…";
+
+
+        try {
+
+            /*
+             * We need SELECT permission on policy_decisions
+             * for the Policy Lab because this page needs the
+             * global dataset.
+             */
+
+            const { data, error } =
+                await db
+                    .from("policy_decisions")
+                    .select(
+                        "education, healthcare, infrastructure, cash"
+                    );
+
+
+            if (error) {
+
+                throw error;
+
+            }
+
+
+            const simulationData =
+                Array.isArray(data)
+                    ? data
+                    : [];
+
+
+            calculateData(
+                simulationData
+            );
+
+
+            createCharts(
+                simulationData
+            );
+
+
+            lastUpdated.textContent =
+                "LIVE";
+
+
+        }
+
+        catch (error) {
+
+            console.error(
+                "POLICY LAB SUPABASE ERROR:",
+                error
+            );
+
+
+            participantCount.textContent =
+                "—";
+
+
+            averageEducation.textContent =
+                "—";
+
+            averageHealthcare.textContent =
+                "—";
+
+            averageInfrastructure.textContent =
+                "—";
+
+            averageCash.textContent =
+                "—";
+
+
+            largestPolicy.textContent =
+                "UNAVAILABLE";
+
+
+            balancedChoices.textContent =
+                "—";
+
+
+            lastUpdated.textContent =
+                "ERROR";
+
+
+            automaticFinding.textContent =
+                "The live dataset could not be loaded.";
+
+
+            automaticExplanation.textContent =
+                "Check the browser console and confirm that the policy_decisions table allows SELECT access for the anonymous user.";
+
+
+            showChartError(
+                "allocationChart"
+            );
+
+            showChartError(
+                "preferenceChart"
+            );
+
+        }
+
+    }
+
+
+    /* =====================================================
+       CALCULATE GLOBAL DATA
+    ====================================================== */
+
+    function calculateData(
+        simulationData
+    ) {
+
+        const count =
+            simulationData.length;
+
+
+        participantCount.textContent =
+            count;
+
+
+        /*
+         * No simulations yet.
+         */
+
+        if (count === 0) {
+
+            averageEducation.textContent =
+                "0%";
+
+            averageHealthcare.textContent =
+                "0%";
+
+            averageInfrastructure.textContent =
+                "0%";
+
+            averageCash.textContent =
+                "0%";
+
+
+            largestPolicy.textContent =
+                "—";
+
+
+            balancedChoices.textContent =
+                "0%";
+
+
+            automaticFinding.textContent =
+                "Waiting for more simulation data.";
+
+
+            automaticExplanation.textContent =
+                "Once participants complete simulations, this section will automatically summarize the strongest pattern in the dataset.";
+
+
+            return;
+
+        }
+
+
+        let educationTotal = 0;
+
+        let healthcareTotal = 0;
+
+        let infrastructureTotal = 0;
+
+        let cashTotal = 0;
+
+        let balancedCount = 0;
+
+
+        const policyWins = {
+
+            Education: 0,
+
+            Healthcare: 0,
+
+            Infrastructure: 0,
+
+            "Cash Transfers": 0
+
+        };
+
+
+        simulationData.forEach(
+            function(data) {
+
+                const education =
+                    Number(data.education) || 0;
+
+                const healthcare =
+                    Number(data.healthcare) || 0;
+
+                const infrastructure =
+                    Number(data.infrastructure) || 0;
+
+                const cash =
+                    Number(data.cash) || 0;
+
+
+                educationTotal +=
+                    education;
+
+                healthcareTotal +=
+                    healthcare;
+
+                infrastructureTotal +=
+                    infrastructure;
+
+                cashTotal +=
+                    cash;
+
+
+                const choices = {
+
+                    Education:
+                        education,
+
+                    Healthcare:
+                        healthcare,
+
+                    Infrastructure:
+                        infrastructure,
+
+                    "Cash Transfers":
+                        cash
+
+                };
+
+
+                /*
+                 * Determine the largest allocation.
+                 */
+
+                const sorted =
+                    Object.entries(
+                        choices
+                    ).sort(
+                        function(a, b) {
+
+                            return b[1] - a[1];
+
+                        }
+                    );
+
+
+                policyWins[
+                    sorted[0][0]
+                ]++;
+
+
+                /*
+                 * Balanced = every category
+                 * receives between 20% and 30%.
+                 */
+
+                const values =
+                    Object.values(
+                        choices
+                    );
+
+
+                const isBalanced =
+                    values.every(
+                        function(value) {
+
+                            return (
+                                value >= 20 &&
+                                value <= 30
+                            );
+
+                        }
+                    );
+
+
+                if (isBalanced) {
+
+                    balancedCount++;
+
+                }
+
+            }
+        );
+
+
+        /*
+         * Averages
+         */
+
+        const educationAverage =
+            educationTotal / count;
+
+        const healthcareAverage =
+            healthcareTotal / count;
+
+        const infrastructureAverage =
+            infrastructureTotal / count;
+
+        const cashAverage =
+            cashTotal / count;
+
+
+        averageEducation.textContent =
+            educationAverage.toFixed(1) + "%";
+
+
+        averageHealthcare.textContent =
+            healthcareAverage.toFixed(1) + "%";
+
+
+        averageInfrastructure.textContent =
+            infrastructureAverage.toFixed(1) + "%";
+
+
+        averageCash.textContent =
+            cashAverage.toFixed(1) + "%";
+
+
+        /*
+         * Most common largest allocation
+         */
+
+        const winner =
+            Object.entries(
+                policyWins
+            ).sort(
+                function(a, b) {
+
+                    return b[1] - a[1];
+
+                }
+            )[0];
+
+
+        largestPolicy.textContent =
+            winner[0];
+
+
+        /*
+         * Balanced decisions
+         */
+
+        balancedChoices.textContent =
+            (
+                balancedCount /
+                count *
+                100
+            ).toFixed(1) + "%";
+
+
+        /*
+         * Automatic finding
+         */
+
+        const averages = {
+
+            Education:
+                educationAverage,
+
+            Healthcare:
+                healthcareAverage,
+
+            Infrastructure:
+                infrastructureAverage,
+
+            "Cash Transfers":
+                cashAverage
+
+        };
+
+
+        const averageWinner =
+            Object.entries(
+                averages
+            ).sort(
+                function(a, b) {
+
+                    return b[1] - a[1];
+
+                }
+            )[0];
+
+
+        automaticFinding.textContent =
+            averageWinner[0] +
+            " currently receives the largest average allocation.";
+
+
+        automaticExplanation.textContent =
+            "Across " +
+            count +
+            " completed simulation" +
+            (
+                count === 1
+                    ? ""
+                    : "s"
+            ) +
+            ", participants allocated an average of " +
+            averageWinner[1].toFixed(1) +
+            "% of their budget to " +
+            averageWinner[0] +
+            ". " +
+            (
+                balancedCount > 0
+
+                    ? balancedCount +
+                      " participant" +
+                      (
+                          balancedCount === 1
+                              ? ""
+                              : "s"
+                      ) +
+                      " used a relatively balanced allocation."
+
+                    : "No participants have used a fully balanced allocation yet."
+            );
+
+    }
+
+
+    /* =====================================================
+       CREATE CHARTS
+    ====================================================== */
+
+    function createCharts(
+        simulationData
+    ) {
+
+        /*
+         * Destroy old charts before recreating them.
+         */
+
+        if (allocationChart) {
+
+            allocationChart.destroy();
+
+        }
+
+
+        if (preferenceChart) {
+
+            preferenceChart.destroy();
+
+        }
+
+
+        const count =
+            simulationData.length;
+
+
+        let educationAverage = 0;
+
+        let healthcareAverage = 0;
+
+        let infrastructureAverage = 0;
+
+        let cashAverage = 0;
+
+
+        const policyWins = {
+
+            Education: 0,
+
+            Healthcare: 0,
+
+            Infrastructure: 0,
+
+            "Cash Transfers": 0
+
+        };
+
+
+        /*
+         * Calculate chart data.
+         */
+
+        if (count > 0) {
+
+            let educationTotal = 0;
+
+            let healthcareTotal = 0;
+
+            let infrastructureTotal = 0;
+
+            let cashTotal = 0;
+
+
+            simulationData.forEach(
+                function(data) {
+
+                    const education =
+                        Number(data.education) || 0;
+
+                    const healthcare =
+                        Number(data.healthcare) || 0;
+
+                    const infrastructure =
+                        Number(data.infrastructure) || 0;
+
+                    const cash =
+                        Number(data.cash) || 0;
+
+
+                    educationTotal +=
+                        education;
+
+                    healthcareTotal +=
+                        healthcare;
+
+                    infrastructureTotal +=
+                        infrastructure;
+
+                    cashTotal +=
+                        cash;
+
+
+                    const choices = {
+
+                        Education:
+                            education,
+
+                        Healthcare:
+                            healthcare,
+
+                        Infrastructure:
+                            infrastructure,
+
+                        "Cash Transfers":
+                            cash
+
+                    };
+
+
+                    const winner =
+                        Object.entries(
+                            choices
+                        ).sort(
+                            function(a, b) {
+
+                                return b[1] - a[1];
+
+                            }
+                        )[0][0];
+
+
+                    policyWins[
+                        winner
+                    ]++;
+
+                }
+            );
+
+
+            educationAverage =
+                educationTotal / count;
+
+            healthcareAverage =
+                healthcareTotal / count;
+
+            infrastructureAverage =
+                infrastructureTotal / count;
+
+            cashAverage =
+                cashTotal / count;
+
+        }
+
+
+        /* =================================================
+           ALLOCATION BAR CHART
+        ================================================== */
+
+        const allocationCanvas =
+            document.getElementById(
+                "allocationChart"
+            );
+
+
+        allocationChart =
+            new Chart(
+                allocationCanvas,
+                {
+
+                    type: "bar",
+
+
+                    data: {
+
+                        labels: [
+
+                            "Education",
+
+                            "Healthcare",
+
+                            "Infrastructure",
+
+                            "Cash"
+
+                        ],
+
+
+                        datasets: [
+
+                            {
+
+                                label:
+                                    "Average allocation",
+
+                                data: [
+
+                                    educationAverage,
+
+                                    healthcareAverage,
+
+                                    infrastructureAverage,
+
+                                    cashAverage
+
+                                ],
+
+                                borderWidth:
+                                    1
+
+                            }
+
+                        ]
+
+                    },
+
+
+                    options: {
+
+                        responsive:
+                            true,
+
+                        maintainAspectRatio:
+                            false,
+
+
+                        plugins: {
+
+                            legend: {
+
+                                display:
+                                    false
+
+                            }
+
+                        },
+
+
+                        scales: {
+
+                            y: {
+
+                                beginAtZero:
+                                    true,
+
+                                max:
+                                    100,
+
+
+                                grid: {
+
+                                    color:
+                                        "#d6d0c4"
+
+                                },
+
+
+                                ticks: {
+
+                                    callback:
+                                        function(value) {
+
+                                            return (
+                                                value +
+                                                "%"
+                                            );
+
+                                        }
+
+                                }
+
+                            },
+
+
+                            x: {
+
+                                grid: {
+
+                                    display:
+                                        false
+
+                                }
+
+                            }
+
+                        }
+
+                    }
+
+                }
+            );
+
+
+        /* =================================================
+           PREFERENCE DOUGHNUT
+        ================================================== */
+
+        const preferenceCanvas =
+            document.getElementById(
+                "preferenceChart"
+            );
+
+
+        preferenceChart =
+            new Chart(
+                preferenceCanvas,
+                {
+
+                    type:
+                        "doughnut",
+
+
+                    data: {
+
+                        labels: [
+
+                            "Education",
+
+                            "Healthcare",
+
+                            "Infrastructure",
+
+                            "Cash Transfers"
+
+                        ],
+
+
+                        datasets: [
+
+                            {
+
+                                data: [
+
+                                    policyWins.Education,
+
+                                    policyWins.Healthcare,
+
+                                    policyWins.Infrastructure,
+
+                                    policyWins[
+                                        "Cash Transfers"
+                                    ]
+
+                                ],
+
+                                borderWidth:
+                                    1
+
+                            }
+
+                        ]
+
+                    },
+
+
+                    options: {
+
+                        responsive:
+                            true,
+
+                        maintainAspectRatio:
+                            false,
+
+                        cutout:
+                            "62%",
+
+
+                        plugins: {
+
+                            legend: {
+
+                                position:
+                                    "bottom",
+
+
+                                labels: {
+
+                                    padding:
+                                        18,
+
+                                    font: {
+
+                                        size:
+                                            10
+
+                                    }
+
+                                }
+
+                            }
+
+                        }
+
+                    }
+
+                }
+            );
+
+    }
+
+
+    /* =====================================================
+       CHART ERROR STATE
+    ====================================================== */
+
+    function showChartError(
+        canvasId
+    ) {
+
+        const canvas =
+            document.getElementById(
+                canvasId
+            );
+
+
+        if (!canvas) {
+
+            return;
+
+        }
+
+
+        const wrapper =
+            canvas.parentElement;
+
+
+        canvas.style.display =
+            "none";
+
+
+        const message =
+            document.createElement(
+                "div"
+            );
+
+
+        message.textContent =
+            "Unable to load live chart data.";
+
+
+        message.style.display =
+            "flex";
+
+        message.style.alignItems =
+            "center";
+
+        message.style.justifyContent =
+            "center";
+
+        message.style.height =
+            "100%";
+
+        message.style.minHeight =
+            "250px";
+
+        message.style.fontSize =
+            "14px";
+
+        message.style.fontFamily =
+            "DM Mono, monospace";
+
+
+        wrapper.appendChild(
+            message
+        );
+
+    }
+
+
+    /* =====================================================
+       START POLICY LAB
+    ====================================================== */
+
+    loadPolicyData();
+
+
+    /*
+     * Refresh the global dataset every 30 seconds.
+     * This means the Policy Lab updates automatically
+     * without the visitor needing to refresh the page.
+     */
+
+    setInterval(
+        loadPolicyData,
+        30000
+    );
+
+</script>
+
+</body>
+
+</html>

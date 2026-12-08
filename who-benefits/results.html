@@ -1,0 +1,1384 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Your Results — Who Benefits?</title>
+
+    <link
+        rel="stylesheet"
+        href="css/style.css"
+    >
+
+</head>
+
+
+<body>
+
+<div class="site">
+
+
+    <!-- =====================================================
+         ANNOUNCEMENT
+    ====================================================== -->
+
+    <div class="announcement">
+
+        ✦ SIMULATION COMPLETE
+        / YOUR DECISION HAS BEEN RECORDED ✦
+
+    </div>
+
+
+
+    <!-- =====================================================
+         HEADER
+    ====================================================== -->
+
+    <header class="site-header">
+
+        <div></div>
+
+
+        <a
+            href="index.html"
+            class="logo"
+        >
+            Who Benefits?
+        </a>
+
+
+        <nav class="main-nav">
+
+            <a
+                href="index.html"
+                class="nav-pill"
+            >
+                Home
+            </a>
+
+
+            <a
+                href="simulation.html"
+                class="nav-pill"
+            >
+                Simulation
+            </a>
+
+
+            <a
+                href="policy-lab.html"
+                class="nav-pill"
+            >
+                Policy Lab
+            </a>
+
+
+            <a
+                href="reality.html"
+                class="nav-pill"
+            >
+                Reality
+            </a>
+
+
+            <a
+                href="about.html"
+                class="nav-pill"
+            >
+                About
+            </a>
+
+        </nav>
+
+    </header>
+
+
+
+    <!-- =====================================================
+         RESULTS HERO
+    ====================================================== -->
+
+    <main>
+
+        <section class="results-hero">
+
+            <span class="pill lime">
+
+                SIMULATION COMPLETE
+
+            </span>
+
+
+            <div
+                class="section-number"
+                style="margin-top:25px;"
+            >
+
+                YOUR POLICY PROFILE
+
+            </div>
+
+
+            <h1
+                class="result-personality"
+                id="resultPersonality"
+            >
+
+                Loading...
+
+            </h1>
+
+
+            <p
+                style="
+                    max-width:600px;
+                    margin:25px auto 0;
+                    color:var(--muted);
+                    line-height:1.7;
+                "
+                id="resultDescription"
+            >
+
+                Calculating your simulated
+                policy outcomes...
+
+            </p>
+
+        </section>
+
+
+
+        <!-- =================================================
+             YOUR ALLOCATION
+        ================================================== -->
+
+        <section class="section">
+
+            <div class="section-header">
+
+                <div>
+
+                    <div class="section-number">
+
+                        01 / YOUR DECISION
+
+                    </div>
+
+
+                    <h2 class="section-title">
+
+                        Where did
+                        your money go?
+
+                    </h2>
+
+                </div>
+
+
+                <p class="section-intro">
+
+                    Your allocation determines the
+                    simulated effects your policy
+                    package produces.
+
+                </p>
+
+            </div>
+
+
+
+            <div class="results-stats">
+
+
+                <!-- EDUCATION -->
+
+                <div class="result-stat">
+
+                    <span
+                        class="result-stat-value"
+                        id="resultEducation"
+                    >
+                        0%
+                    </span>
+
+
+                    <span class="result-stat-label">
+
+                        Education
+
+                    </span>
+
+                </div>
+
+
+
+                <!-- HEALTHCARE -->
+
+                <div class="result-stat">
+
+                    <span
+                        class="result-stat-value"
+                        id="resultHealthcare"
+                    >
+                        0%
+                    </span>
+
+
+                    <span class="result-stat-label">
+
+                        Healthcare
+
+                    </span>
+
+                </div>
+
+
+
+                <!-- INFRASTRUCTURE -->
+
+                <div class="result-stat">
+
+                    <span
+                        class="result-stat-value"
+                        id="resultInfrastructure"
+                    >
+                        0%
+                    </span>
+
+
+                    <span class="result-stat-label">
+
+                        Infrastructure
+
+                    </span>
+
+                </div>
+
+
+
+                <!-- CASH -->
+
+                <div class="result-stat">
+
+                    <span
+                        class="result-stat-value"
+                        id="resultCash"
+                    >
+                        0%
+                    </span>
+
+
+                    <span class="result-stat-label">
+
+                        Cash Transfers
+
+                    </span>
+
+                </div>
+
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             SIMULATED OUTCOMES
+        ================================================== -->
+
+        <section class="section">
+
+            <div class="section-header">
+
+                <div>
+
+                    <div class="section-number">
+
+                        02 / SIMULATED OUTCOMES
+
+                    </div>
+
+
+                    <h2 class="section-title">
+
+                        So what
+                        happened?
+
+                    </h2>
+
+                </div>
+
+
+                <p class="section-intro">
+
+                    These indicators are generated
+                    by the simulation model from
+                    the policy allocation you chose.
+
+                </p>
+
+            </div>
+
+
+
+            <div class="results-stats">
+
+
+                <!-- POVERTY -->
+
+                <div class="result-stat">
+
+                    <span
+                        class="result-stat-value"
+                        id="povertyResult"
+                    >
+                        —
+                    </span>
+
+
+                    <span class="result-stat-label">
+
+                        Poverty
+
+                    </span>
+
+                </div>
+
+
+
+                <!-- GROWTH -->
+
+                <div class="result-stat">
+
+                    <span
+                        class="result-stat-value"
+                        id="growthResult"
+                    >
+                        —
+                    </span>
+
+
+                    <span class="result-stat-label">
+
+                        Economic Growth
+
+                    </span>
+
+                </div>
+
+
+
+                <!-- INEQUALITY -->
+
+                <div class="result-stat">
+
+                    <span
+                        class="result-stat-value"
+                        id="inequalityResult"
+                    >
+                        —
+                    </span>
+
+
+                    <span class="result-stat-label">
+
+                        Inequality
+
+                    </span>
+
+                </div>
+
+
+
+                <!-- INFLATION -->
+
+                <div class="result-stat">
+
+                    <span
+                        class="result-stat-value"
+                        id="inflationResult"
+                    >
+                        —
+                    </span>
+
+
+                    <span class="result-stat-label">
+
+                        Inflation
+
+                    </span>
+
+                </div>
+
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             AUTOMATIC EXPLANATION
+        ================================================== -->
+
+        <section class="section">
+
+            <div class="insight-card">
+
+                <div class="insight-label">
+
+                    ✦ SIMULATION INSIGHT
+
+                </div>
+
+
+                <h2
+                    class="insight-title"
+                    id="insightTitle"
+                >
+
+                    Your policy choices created
+                    a particular set of trade-offs.
+
+                </h2>
+
+
+                <p
+                    class="insight-text"
+                    id="insightText"
+                >
+
+                    Your results are being analysed.
+
+                </p>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             WHAT NEXT
+        ================================================== -->
+
+        <section class="section">
+
+            <div class="section-header">
+
+                <div>
+
+                    <div class="section-number">
+
+                        03 / KEEP EXPLORING
+
+                    </div>
+
+
+                    <h2 class="section-title">
+
+                        Your decision
+                        is one data point.
+
+                    </h2>
+
+                </div>
+
+
+                <p class="section-intro">
+
+                    Thousands of individual choices
+                    can reveal patterns that a single
+                    simulation cannot.
+
+                </p>
+
+            </div>
+
+
+
+            <div class="card-grid">
+
+
+                <!-- POLICY LAB -->
+
+                <article class="card">
+
+                    <div class="card-content">
+
+                        <span class="pill blue">
+
+                            LIVE DATA
+
+                        </span>
+
+
+                        <h3 class="card-title">
+
+                            See what everyone else chose.
+
+                        </h3>
+
+
+                        <p class="card-text">
+
+                            Explore the anonymous aggregate
+                            dataset and see how your choices
+                            compare with other participants.
+
+                        </p>
+
+
+                        <div class="button-row">
+
+                            <a
+                                href="policy-lab.html"
+                                class="button"
+                            >
+
+                                Explore Data →
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+
+                <!-- REALITY -->
+
+                <article class="card">
+
+                    <div class="card-content">
+
+                        <span class="pill pink">
+
+                            REAL WORLD
+
+                        </span>
+
+
+                        <h3 class="card-title">
+
+                            What happens outside the model?
+
+                        </h3>
+
+
+                        <p class="card-text">
+
+                            Compare the simulation's assumptions
+                            with real development policies and
+                            their outcomes.
+
+                        </p>
+
+
+                        <div class="button-row">
+
+                            <a
+                                href="reality.html"
+                                class="button secondary"
+                            >
+
+                                Reality Check →
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+
+                <!-- RUN AGAIN -->
+
+                <article class="card">
+
+                    <div class="card-content">
+
+                        <span class="pill lime">
+
+                            AGAIN?
+
+                        </span>
+
+
+                        <h3 class="card-title">
+
+                            Make a different decision.
+
+                        </h3>
+
+
+                        <p class="card-text">
+
+                            Change your priorities and see
+                            how a different allocation affects
+                            the simulated economy.
+
+                        </p>
+
+
+                        <div class="button-row">
+
+                            <a
+                                href="simulation.html"
+                                class="button"
+                            >
+
+                                Run Again →
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             DATA ETHICS
+        ================================================== -->
+
+        <section class="section">
+
+            <div class="ethics-grid">
+
+
+                <div class="ethics-card collect">
+
+                    <h3>
+
+                        What is collected?
+
+                    </h3>
+
+
+                    <ul class="ethics-list">
+
+                        <li>
+                            POLICY ALLOCATIONS
+                        </li>
+
+                        <li>
+                            SIMULATION OUTCOMES
+                        </li>
+
+                        <li>
+                            AGGREGATE STATISTICS
+                        </li>
+
+                        <li>
+                            SIMULATION TIMESTAMP
+                        </li>
+
+                    </ul>
+
+                </div>
+
+
+
+                <div class="ethics-card never">
+
+                    <h3>
+
+                        What isn't collected?
+
+                    </h3>
+
+
+                    <ul class="ethics-list">
+
+                        <li>
+                            NO NAMES
+                        </li>
+
+                        <li>
+                            NO EMAIL ADDRESSES
+                        </li>
+
+                        <li>
+                            NO PHONE NUMBERS
+                        </li>
+
+                        <li>
+                            NO PERSONAL IDENTIFIERS
+                        </li>
+
+                    </ul>
+
+                </div>
+
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+
+    <!-- =====================================================
+         FOOTER
+    ====================================================== -->
+
+    <footer class="site-footer">
+
+        <div class="footer-grid">
+
+
+            <div>
+
+                <div class="footer-logo">
+
+                    Who Benefits?
+
+                </div>
+
+            </div>
+
+
+            <div>
+
+                <div class="footer-heading">
+
+                    Explore
+
+                </div>
+
+
+                <div class="footer-links">
+
+                    <a href="index.html">
+                        Home
+                    </a>
+
+                    <a href="simulation.html">
+                        Simulation
+                    </a>
+
+                    <a href="policy-lab.html">
+                        Policy Lab
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div>
+
+                <div class="footer-heading">
+
+                    Research
+
+                </div>
+
+
+                <div class="footer-links">
+
+                    <a href="reality.html">
+                        Reality
+                    </a>
+
+                    <a href="model.html">
+                        Model
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div>
+
+                <div class="footer-heading">
+
+                    Project
+
+                </div>
+
+
+                <div class="footer-links">
+
+                    <a href="about.html">
+                        About
+                    </a>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <span>
+
+                WHO BENEFITS? / 2026
+
+            </span>
+
+
+            <span>
+
+                ANONYMOUS EXPERIMENT
+                · NO PERSONAL DATA
+
+            </span>
+
+        </div>
+
+    </footer>
+
+
+</div>
+
+
+
+<!-- =========================================================
+     RESULTS JAVASCRIPT
+========================================================= -->
+
+<script>
+
+
+    /* =========================================================
+       01. GET SAVED DECISION
+    ========================================================= */
+
+    const savedDecision =
+        localStorage.getItem(
+            "latestPolicyDecision"
+        );
+
+
+
+    /* =========================================================
+       02. GET PAGE ELEMENTS
+    ========================================================= */
+
+    const resultPersonality =
+        document.getElementById(
+            "resultPersonality"
+        );
+
+    const resultDescription =
+        document.getElementById(
+            "resultDescription"
+        );
+
+
+
+    /* =========================================================
+       03. HANDLE MISSING DECISION
+    ========================================================= */
+
+    if (!savedDecision) {
+
+        resultPersonality.textContent =
+            "NO SIMULATION YET";
+
+
+        resultDescription.textContent =
+            "Complete the policy simulation first to generate your results.";
+
+
+        document.getElementById(
+            "insightTitle"
+        ).textContent =
+            "Your policy profile is waiting.";
+
+
+        document.getElementById(
+            "insightText"
+        ).textContent =
+            "Return to the Simulation page, allocate the full budget, and lock in your decision.";
+
+
+    }
+
+
+    /* =========================================================
+       04. RUN RESULTS
+    ========================================================= */
+
+    else {
+
+        let decision;
+
+
+        /*
+         * Safely parse the stored decision.
+         */
+
+        try {
+
+            decision =
+                JSON.parse(
+                    savedDecision
+                );
+
+        }
+
+        catch (error) {
+
+            console.error(
+                "RESULTS DATA ERROR:",
+                error
+            );
+
+
+            resultPersonality.textContent =
+                "RESULTS UNAVAILABLE";
+
+
+            resultDescription.textContent =
+                "We could not read your saved simulation decision. Please run the simulation again.";
+
+
+            document.getElementById(
+                "insightTitle"
+            ).textContent =
+                "Something went wrong.";
+
+
+            document.getElementById(
+                "insightText"
+            ).textContent =
+                "Your previous decision could not be loaded. Please return to the Simulation page and try again.";
+
+
+            decision = null;
+
+        }
+
+
+
+        /* =====================================================
+           05. VALIDATE DECISION
+        ====================================================== */
+
+        if (decision) {
+
+
+            const education =
+                Number(
+                    decision.education
+                );
+
+
+            const healthcare =
+                Number(
+                    decision.healthcare
+                );
+
+
+            const infrastructure =
+                Number(
+                    decision.infrastructure
+                );
+
+
+            const cash =
+                Number(
+                    decision.cash
+                );
+
+
+            const total =
+                education +
+                healthcare +
+                infrastructure +
+                cash;
+
+
+
+            /*
+             * Make sure all values are valid.
+             */
+
+            const validDecision =
+                Number.isFinite(education) &&
+                Number.isFinite(healthcare) &&
+                Number.isFinite(infrastructure) &&
+                Number.isFinite(cash) &&
+                total === 100;
+
+
+
+            if (!validDecision) {
+
+                resultPersonality.textContent =
+                    "INVALID POLICY ALLOCATION";
+
+
+                resultDescription.textContent =
+                    "The saved decision does not contain a valid 100% allocation. Please run the simulation again.";
+
+
+                document.getElementById(
+                    "insightTitle"
+                ).textContent =
+                    "Your decision could not be calculated.";
+
+
+                document.getElementById(
+                    "insightText"
+                ).textContent =
+                    "Return to the Simulation page and submit a valid allocation.";
+
+            }
+
+
+            else {
+
+
+                /* =================================================
+                   06. DISPLAY ALLOCATION
+                ================================================== */
+
+                document.getElementById(
+                    "resultEducation"
+                ).textContent =
+                    education + "%";
+
+
+                document.getElementById(
+                    "resultHealthcare"
+                ).textContent =
+                    healthcare + "%";
+
+
+                document.getElementById(
+                    "resultInfrastructure"
+                ).textContent =
+                    infrastructure + "%";
+
+
+                document.getElementById(
+                    "resultCash"
+                ).textContent =
+                    cash + "%";
+
+
+
+                /* =================================================
+                   07. ECONOMIC MODEL
+                ==================================================
+
+                   FIRST-VERSION PLACEHOLDER MODEL
+
+                   These coefficients are currently illustrative.
+                   They should eventually be replaced with the
+                   evidence-based model and sources shown on
+                   the Model page.
+
+                ================================================== */
+
+
+                /*
+                 * Poverty reduction
+                 *
+                 * Cash transfers have the strongest
+                 * short-run poverty effect.
+                 */
+
+                const povertyReduction =
+                    (
+                        cash * 0.18 +
+                        education * 0.08 +
+                        healthcare * 0.10 +
+                        infrastructure * 0.06
+                    ) / 10;
+
+
+
+                /*
+                 * Economic growth
+                 *
+                 * Infrastructure and education
+                 * receive larger weights.
+                 */
+
+                const growth =
+                    (
+                        infrastructure * 0.16 +
+                        education * 0.13 +
+                        healthcare * 0.06 +
+                        cash * 0.025
+                    ) / 10;
+
+
+
+                /*
+                 * Inequality reduction
+                 *
+                 * Cash transfers and education
+                 * receive larger effects.
+                 */
+
+                const inequalityReduction =
+                    (
+                        cash * 0.15 +
+                        education * 0.09 +
+                        healthcare * 0.08 +
+                        infrastructure * 0.04
+                    ) / 10;
+
+
+
+                /*
+                 * Inflation pressure
+                 *
+                 * This is intentionally smaller
+                 * than the other model effects.
+                 */
+
+                const inflation =
+                    (
+                        cash * 0.035 +
+                        infrastructure * 0.025 +
+                        healthcare * 0.02 +
+                        education * 0.01
+                    ) / 10;
+
+
+
+                /* =================================================
+                   08. DISPLAY OUTCOMES
+                ================================================== */
+
+                document.getElementById(
+                    "povertyResult"
+                ).textContent =
+                    "-" +
+                    povertyReduction.toFixed(1) +
+                    "%";
+
+
+                document.getElementById(
+                    "growthResult"
+                ).textContent =
+                    "+" +
+                    growth.toFixed(1) +
+                    "%";
+
+
+                document.getElementById(
+                    "inequalityResult"
+                ).textContent =
+                    "-" +
+                    inequalityReduction.toFixed(1) +
+                    "%";
+
+
+                document.getElementById(
+                    "inflationResult"
+                ).textContent =
+                    "+" +
+                    inflation.toFixed(1) +
+                    "%";
+
+
+
+                /* =================================================
+                   09. FIND DOMINANT POLICY
+                ================================================== */
+
+                const policies = [
+
+                    {
+                        name: "Education",
+                        value: education
+                    },
+
+                    {
+                        name: "Healthcare",
+                        value: healthcare
+                    },
+
+                    {
+                        name: "Infrastructure",
+                        value: infrastructure
+                    },
+
+                    {
+                        name: "Cash Transfers",
+                        value: cash
+                    }
+
+                ];
+
+
+                policies.sort(
+                    function(a, b) {
+
+                        return b.value - a.value;
+
+                    }
+                );
+
+
+                const strongestPolicy =
+                    policies[0];
+
+
+
+                /* =================================================
+                   10. DETERMINE POLICY PERSONALITY
+                ================================================== */
+
+                let personality =
+                    "BALANCED STRATEGIST";
+
+
+                let description =
+                    "You distributed resources relatively evenly across the major policy areas.";
+
+
+
+                if (
+                    strongestPolicy.name ===
+                    "Cash Transfers"
+                ) {
+
+                    personality =
+                        "THE DIRECT SUPPORTER";
+
+
+                    description =
+                        "You prioritised immediate support for households, placing greater weight on short-term poverty reduction.";
+
+                }
+
+
+
+                else if (
+                    strongestPolicy.name ===
+                    "Education"
+                ) {
+
+                    personality =
+                        "THE LONG-TERM INVESTOR";
+
+
+                    description =
+                        "You prioritised human capital, accepting that some benefits may take longer to appear.";
+
+                }
+
+
+
+                else if (
+                    strongestPolicy.name ===
+                    "Infrastructure"
+                ) {
+
+                    personality =
+                        "THE BUILDER";
+
+
+                    description =
+                        "You prioritised productive infrastructure, betting on stronger long-run economic capacity.";
+
+                }
+
+
+
+                else if (
+                    strongestPolicy.name ===
+                    "Healthcare"
+                ) {
+
+                    personality =
+                        "THE WELLBEING ADVOCATE";
+
+
+                    description =
+                        "You prioritised health and wellbeing as a foundation for economic participation.";
+
+                }
+
+
+
+                /* =================================================
+                   11. DISPLAY PERSONALITY
+                ================================================== */
+
+                resultPersonality.textContent =
+                    personality;
+
+
+                resultDescription.textContent =
+                    description;
+
+
+
+                /* =================================================
+                   12. AUTOMATIC INSIGHT
+                ================================================== */
+
+                const insightTitle =
+                    "Your largest policy bet was " +
+                    strongestPolicy.name +
+                    ".";
+
+
+                const insightText =
+                    "You allocated " +
+                    strongestPolicy.value +
+                    "% of your budget to " +
+                    strongestPolicy.name +
+                    ". In this model, that changes the balance between short-term social protection and longer-term economic effects.";
+
+
+                document.getElementById(
+                    "insightTitle"
+                ).textContent =
+                    insightTitle;
+
+
+                document.getElementById(
+                    "insightText"
+                ).textContent =
+                    insightText;
+
+            }
+
+        }
+
+    }
+
+
+</script>
+
+
+</body>
+
+</html>

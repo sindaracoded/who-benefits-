@@ -1,0 +1,1061 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Simulation — Who Benefits?</title>
+
+    <link
+        rel="stylesheet"
+        href="css/style.css"
+    >
+
+</head>
+
+
+<body>
+
+<div class="site">
+
+
+    <!-- =====================================================
+         ANNOUNCEMENT
+    ====================================================== -->
+
+    <div class="announcement">
+
+        ✦ ANONYMOUS POLICY EXPERIMENT
+        / NO PERSONAL INFORMATION COLLECTED ✦
+
+    </div>
+
+
+
+    <!-- =====================================================
+         HEADER
+    ====================================================== -->
+
+    <header class="site-header">
+
+        <div></div>
+
+
+        <a
+            href="index.html"
+            class="logo"
+        >
+            Who Benefits?
+        </a>
+
+
+        <nav class="main-nav">
+
+            <a
+                href="index.html"
+                class="nav-pill"
+            >
+                Home
+            </a>
+
+
+            <a
+                href="simulation.html"
+                class="nav-pill active"
+            >
+                Simulation
+            </a>
+
+
+            <a
+                href="policy-lab.html"
+                class="nav-pill"
+            >
+                Policy Lab
+            </a>
+
+
+
+            <a
+                href="about.html"
+                class="nav-pill"
+            >
+                About
+            </a>
+
+        </nav>
+
+    </header>
+
+
+
+    <!-- =====================================================
+         SIMULATION
+    ====================================================== -->
+
+    <main>
+
+        <section class="simulation-shell">
+
+
+            <!-- =================================================
+                 TOP
+            ================================================== -->
+
+            <div class="simulation-top">
+
+                <div>
+
+                    <span class="pill pink">
+                        POLICY EXPERIMENT
+                    </span>
+
+
+                    <h1 class="simulation-title">
+                        You have the
+                        budget.
+                    </h1>
+
+                </div>
+
+
+                <div class="round-counter">
+
+                    ROUND
+
+                    <strong id="roundNumber">
+                        01 / 05
+                    </strong>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- =================================================
+                 INTRODUCTION
+            ================================================== -->
+
+            <div
+                style="
+                    max-width: 650px;
+                    margin: 35px 0;
+                "
+            >
+
+                <p>
+                    Imagine you are responsible for
+                    allocating a government's development
+                    budget.
+                </p>
+
+
+                <p>
+                    You cannot fund everything equally.
+                    Increasing investment in one area means
+                    reducing resources elsewhere.
+                </p>
+
+
+                <p>
+                    Your decisions will influence the
+                    simulated outcomes of the economy.
+                </p>
+
+            </div>
+
+
+
+            <!-- =================================================
+                 BUDGET
+            ================================================== -->
+
+            <div class="budget-card">
+
+                <div>
+
+                    <div class="budget-label">
+                        AVAILABLE POLICY BUDGET
+                    </div>
+
+
+                    <div
+                        class="budget-value"
+                        id="budgetDisplay"
+                    >
+                        $100,000,000
+                    </div>
+
+                </div>
+
+
+                <div>
+
+                    <span class="pill lime">
+                        ALLOCATE 100%
+                    </span>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- =================================================
+                 POLICY OPTIONS
+            ================================================== -->
+
+            <div
+                style="
+                    margin-bottom: 30px;
+                "
+            >
+
+                <span class="section-number">
+                    01 / MAKE YOUR DECISION
+                </span>
+
+
+                <h2
+                    style="
+                        font-family: var(--display);
+                        font-size: clamp(2.5rem, 5vw, 5rem);
+                        font-weight: 400;
+                        line-height: 1;
+                        margin: 10px 0;
+                    "
+                >
+                    Where should the money go?
+                </h2>
+
+
+                <p
+                    style="
+                        max-width: 600px;
+                        color: var(--muted);
+                    "
+                >
+                    Move the sliders to decide how the
+                    government should distribute its
+                    resources.
+                </p>
+
+            </div>
+
+
+
+            <!-- =================================================
+                 POLICY GRID
+            ================================================== -->
+
+            <div class="policy-grid">
+
+
+                <!-- EDUCATION -->
+
+                <article class="policy-card">
+
+                    <div class="policy-card-header">
+
+                        <div>
+
+                            <span class="pill blue">
+                                HUMAN CAPITAL
+                            </span>
+
+
+                            <h3 class="policy-name">
+                                Education
+                            </h3>
+
+                        </div>
+
+
+                        <strong
+                            class="policy-percentage"
+                            id="educationValue"
+                        >
+                            25%
+                        </strong>
+
+                    </div>
+
+
+                    <p class="policy-description">
+
+                        Investment in schools,
+                        teachers, training and
+                        educational access.
+
+                    </p>
+
+
+                    <input
+                        type="range"
+                        class="policy-slider"
+                        id="education"
+                        min="0"
+                        max="100"
+                        value="25"
+                    >
+
+                </article>
+
+
+
+                <!-- HEALTHCARE -->
+
+                <article class="policy-card">
+
+                    <div class="policy-card-header">
+
+                        <div>
+
+                            <span class="pill pink">
+                                WELLBEING
+                            </span>
+
+
+                            <h3 class="policy-name">
+                                Healthcare
+                            </h3>
+
+                        </div>
+
+
+                        <strong
+                            class="policy-percentage"
+                            id="healthcareValue"
+                        >
+                            25%
+                        </strong>
+
+                    </div>
+
+
+                    <p class="policy-description">
+
+                        Investment in hospitals,
+                        healthcare access,
+                        prevention and public health.
+
+                    </p>
+
+
+                    <input
+                        type="range"
+                        class="policy-slider"
+                        id="healthcare"
+                        min="0"
+                        max="100"
+                        value="25"
+                    >
+
+                </article>
+
+
+
+                <!-- INFRASTRUCTURE -->
+
+                <article class="policy-card">
+
+                    <div class="policy-card-header">
+
+                        <div>
+
+                            <span class="pill lime">
+                                PRODUCTIVITY
+                            </span>
+
+
+                            <h3 class="policy-name">
+                                Infrastructure
+                            </h3>
+
+                        </div>
+
+
+                        <strong
+                            class="policy-percentage"
+                            id="infrastructureValue"
+                        >
+                            25%
+                        </strong>
+
+                    </div>
+
+
+                    <p class="policy-description">
+
+                        Investment in transport,
+                        electricity, water and
+                        physical infrastructure.
+
+                    </p>
+
+
+                    <input
+                        type="range"
+                        class="policy-slider"
+                        id="infrastructure"
+                        min="0"
+                        max="100"
+                        value="25"
+                    >
+
+                </article>
+
+
+
+                <!-- CASH TRANSFERS -->
+
+                <article class="policy-card">
+
+                    <div class="policy-card-header">
+
+                        <div>
+
+                            <span class="pill blue">
+                                DIRECT SUPPORT
+                            </span>
+
+
+                            <h3 class="policy-name">
+                                Cash Transfers
+                            </h3>
+
+                        </div>
+
+
+                        <strong
+                            class="policy-percentage"
+                            id="cashValue"
+                        >
+                            25%
+                        </strong>
+
+                    </div>
+
+
+                    <p class="policy-description">
+
+                        Direct financial support
+                        targeted toward lower-income
+                        households.
+
+                    </p>
+
+
+                    <input
+                        type="range"
+                        class="policy-slider"
+                        id="cash"
+                        min="0"
+                        max="100"
+                        value="25"
+                    >
+
+                </article>
+
+
+            </div>
+
+
+
+            <!-- =================================================
+                 ALLOCATION STATUS
+            ================================================== -->
+
+            <div
+                style="
+                    margin-top: 25px;
+                    padding: 20px;
+                    border: var(--border);
+                    border-radius: var(--radius-medium);
+                    background: var(--paper);
+                "
+            >
+
+                <div
+                    style="
+                        display:flex;
+                        justify-content:space-between;
+                        gap:20px;
+                        flex-wrap:wrap;
+                    "
+                >
+
+                    <span
+                        style="
+                            font-family:var(--mono);
+                            font-size:10px;
+                        "
+                    >
+                        TOTAL ALLOCATION
+                    </span>
+
+
+                    <strong
+                        id="allocationTotal"
+                        style="
+                            font-family:var(--mono);
+                            font-size:20px;
+                        "
+                    >
+                        100%
+                    </strong>
+
+                </div>
+
+
+                <div
+                    id="allocationMessage"
+                    style="
+                        margin-top:10px;
+                        font-size:12px;
+                        color:var(--muted);
+                    "
+                >
+                    Your budget is fully allocated.
+                </div>
+
+            </div>
+
+
+
+            <!-- =================================================
+                 ANONYMOUS DATA NOTICE
+            ================================================== -->
+
+            <div
+                style="
+                    margin-top: 20px;
+                    padding: 18px 20px;
+                    border: var(--border);
+                    border-radius: var(--radius-medium);
+                    background: var(--cream);
+                "
+            >
+
+                <div
+                    style="
+                        display:flex;
+                        align-items:flex-start;
+                        gap:12px;
+                    "
+                >
+
+                    <span
+                        style="
+                            font-family:var(--mono);
+                            font-size:11px;
+                            flex-shrink:0;
+                        "
+                    >
+                        ✦
+                    </span>
+
+
+                    <p
+                        style="
+                            margin:0;
+                            font-size:11px;
+                            line-height:1.6;
+                            color:var(--muted);
+                        "
+                    >
+
+                        Your decision will be added anonymously
+                        to the Policy Lab dataset. We record only
+                        your policy allocation — no name, email,
+                        phone number or other personal information
+                        is collected.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- =================================================
+                 SUBMIT
+            ================================================== -->
+
+            <div
+                style="
+                    display:flex;
+                    justify-content:center;
+                    margin-top:45px;
+                "
+            >
+
+                <button
+                    class="button"
+                    id="submitDecision"
+                    type="button"
+                >
+                    Lock In My Decision →
+                </button>
+
+            </div>
+
+
+
+        </section>
+
+    </main>
+
+
+
+    <!-- =====================================================
+         FOOTER
+    ====================================================== -->
+
+    <footer class="site-footer">
+
+        <div class="footer-grid">
+
+
+            <div>
+
+                <div class="footer-logo">
+                    Who Benefits?
+                </div>
+
+            </div>
+
+
+            <div>
+
+                <div class="footer-heading">
+                    Explore
+                </div>
+
+
+                <div class="footer-links">
+
+                    <a href="index.html">
+                        Home
+                    </a>
+
+                    <a href="simulation.html">
+                        Simulation
+                    </a>
+
+                    <a href="policy-lab.html">
+                        Policy Lab
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div>
+
+                <div class="footer-heading">
+                    Research
+                </div>
+
+
+                <div class="footer-links">
+
+                    <a href="reality.html">
+                        Reality
+                    </a>
+
+                    <a href="model.html">
+                        Model
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div>
+
+                <div class="footer-heading">
+                    Project
+                </div>
+
+
+                <div class="footer-links">
+
+                    <a href="about.html">
+                        About
+                    </a>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <span>
+                WHO BENEFITS? / 2026
+            </span>
+
+
+            <span>
+                ANONYMOUS EXPERIMENT
+                · NO PERSONAL DATA
+            </span>
+
+        </div>
+
+    </footer>
+
+
+</div>
+
+
+
+<!-- =========================================================
+     SUPABASE
+========================================================= -->
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+
+<script>
+
+
+    /* =========================================================
+       01. SUPABASE CONNECTION
+    ========================================================= */
+
+    const SUPABASE_URL =
+        "https://uzvrfcmuasxhjgnuzben.supabase.co";
+
+
+    const SUPABASE_KEY =
+        "sb_publishable_UvmG1ziHWz-RJMQXVoOaMQ_rEyfFmNq";
+
+
+    const db =
+        window.supabase.createClient(
+            SUPABASE_URL,
+            SUPABASE_KEY
+        );
+
+
+
+    /* =========================================================
+       02. GET POLICY SLIDERS
+    ========================================================= */
+
+    const education =
+        document.getElementById("education");
+
+    const healthcare =
+        document.getElementById("healthcare");
+
+    const infrastructure =
+        document.getElementById("infrastructure");
+
+    const cash =
+        document.getElementById("cash");
+
+
+
+    /* =========================================================
+       03. GET DISPLAY ELEMENTS
+    ========================================================= */
+
+    const educationValue =
+        document.getElementById("educationValue");
+
+    const healthcareValue =
+        document.getElementById("healthcareValue");
+
+    const infrastructureValue =
+        document.getElementById("infrastructureValue");
+
+    const cashValue =
+        document.getElementById("cashValue");
+
+    const allocationTotal =
+        document.getElementById("allocationTotal");
+
+    const allocationMessage =
+        document.getElementById("allocationMessage");
+
+    const submitButton =
+        document.getElementById("submitDecision");
+
+
+
+    /* =========================================================
+       04. UPDATE SIMULATION
+    ========================================================= */
+
+    function updateSimulation() {
+
+        const values = {
+
+            education:
+                Number(education.value),
+
+            healthcare:
+                Number(healthcare.value),
+
+            infrastructure:
+                Number(infrastructure.value),
+
+            cash:
+                Number(cash.value)
+
+        };
+
+
+        const total =
+            values.education +
+            values.healthcare +
+            values.infrastructure +
+            values.cash;
+
+
+        educationValue.textContent =
+            values.education + "%";
+
+        healthcareValue.textContent =
+            values.healthcare + "%";
+
+        infrastructureValue.textContent =
+            values.infrastructure + "%";
+
+        cashValue.textContent =
+            values.cash + "%";
+
+
+        allocationTotal.textContent =
+            total + "%";
+
+
+        if (total === 100) {
+
+            allocationMessage.textContent =
+                "Your budget is fully allocated.";
+
+            allocationMessage.style.color =
+                "var(--muted)";
+
+            submitButton.disabled = false;
+
+        }
+
+        else if (total < 100) {
+
+            allocationMessage.textContent =
+                "You still have " +
+                (100 - total) +
+                "% of the budget available.";
+
+            allocationMessage.style.color =
+                "var(--muted)";
+
+            submitButton.disabled = true;
+
+        }
+
+        else {
+
+            allocationMessage.textContent =
+                "You have exceeded the available budget by " +
+                (total - 100) +
+                "%.";
+
+            allocationMessage.style.color =
+                "var(--black)";
+
+            submitButton.disabled = true;
+
+        }
+
+    }
+
+
+
+    /* =========================================================
+       05. SLIDER EVENTS
+    ========================================================= */
+
+    education.addEventListener(
+        "input",
+        updateSimulation
+    );
+
+    healthcare.addEventListener(
+        "input",
+        updateSimulation
+    );
+
+    infrastructure.addEventListener(
+        "input",
+        updateSimulation
+    );
+
+    cash.addEventListener(
+        "input",
+        updateSimulation
+    );
+
+
+
+    /* =========================================================
+       06. INITIALISE
+    ========================================================= */
+
+    updateSimulation();
+
+
+
+    /* =========================================================
+       07. SUBMIT DECISION TO SUPABASE
+    ========================================================= */
+
+    submitButton.addEventListener(
+        "click",
+        async function () {
+
+            const decision = {
+
+                education:
+                    Number(education.value),
+
+                healthcare:
+                    Number(healthcare.value),
+
+                infrastructure:
+                    Number(infrastructure.value),
+
+                cash:
+                    Number(cash.value)
+
+            };
+
+
+            const total =
+                decision.education +
+                decision.healthcare +
+                decision.infrastructure +
+                decision.cash;
+
+
+            /*
+             * Safety check.
+             */
+
+            if (total !== 100) {
+
+                alert(
+                    "Please allocate exactly 100% of the budget before continuing."
+                );
+
+                return;
+
+            }
+
+
+            /*
+             * Prevent multiple clicks.
+             */
+
+            submitButton.disabled = true;
+
+            submitButton.textContent =
+                "Recording Decision...";
+
+
+            console.log(
+                "Submitting anonymous decision:",
+                decision
+            );
+
+
+            /*
+             * Send the decision to Supabase.
+             *
+             * This is the GLOBAL dataset.
+             */
+
+            const { error } =
+                await db
+                    .from("policy_decisions")
+                    .insert([
+                        decision
+                    ]);
+
+
+            /*
+             * If Supabase rejects the submission,
+             * stop here so the user knows it failed.
+             */
+
+            if (error) {
+
+                console.error(
+                    "SUPABASE ERROR:",
+                    error
+                );
+
+
+                alert(
+                    "We couldn't record your decision. Please try again."
+                );
+
+
+                submitButton.disabled = false;
+
+                submitButton.textContent =
+                    "Lock In My Decision →";
+
+                return;
+
+            }
+
+
+            /*
+             * Save ONLY this participant's decision locally.
+             *
+             * This allows results.html to show
+             * their individual outcome.
+             */
+
+            localStorage.setItem(
+                "latestPolicyDecision",
+                JSON.stringify(decision)
+            );
+
+
+            /*
+             * Go to results.
+             */
+
+            window.location.href =
+                "results.html";
+
+        }
+    );
+
+
+</script>
+
+
+</body>
+
+</html>
