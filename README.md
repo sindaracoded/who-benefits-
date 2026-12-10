@@ -1,7 +1,7 @@
-# who benefits? ⌁
+# Who benefits? ⌁
 
 <p align="center">
-  *examining the distribution of economic consequences.*
+  * Examining the distribution of economic consequences.*
 </p>
 
 ---
@@ -10,7 +10,7 @@
 
 Economic growth is not the same as shared prosperity.
 
-**who benefits?** investigates the distributional effects of economic policies, institutional decisions, and market structures.
+** Who benefits?** Investigates the distributional effects of economic policies, institutional decisions, and market structures.
 
 Looking beyond headline figures to understand who gains, who pays, and whose interests shape the outcome.
 
