@@ -1,12 +1,12 @@
 # ⟡ Who Benefits?
 
-### An interactive public-policy simulation exploring government spending, economic priorities and the distribution of public resources.
+### An interactive public-policy simulation exploring government spending, economic priorities, and the distribution of public resources.
 
 𓂃 **Who Benefits?** is an interactive policy simulation examining how governments allocate public resources and how budgetary decisions affect different sectors of society.
 
-The project allows users to experiment with a hypothetical **$100 million public budget**, distributing resources across areas such as cash transfers, education, healthcare and infrastructure.
+The project allows users to experiment with a hypothetical **$100 million public budget**, distributing resources across areas such as cash transfers, education, healthcare, and infrastructure.
 
-By changing spending priorities, users can explore the trade-offs, consequences and competing needs behind public expenditure.
+By changing spending priorities, users can explore the trade-offs, consequences, and competing needs behind public expenditure.
 
 **Explore the project:** [Who Benefits?](https://whobenefits.netlify.app)
 
@@ -14,7 +14,7 @@ By changing spending priorities, users can explore the trade-offs, consequences 
 
 ## § The Idea
 
-A government budget is more than a financial document. It reflects political priorities, economic assumptions and decisions about whose needs deserve attention.
+A government budget is more than a financial document. It reflects political priorities, economic assumptions, and decisions about whose needs deserve attention.
 
 Allocating more resources to healthcare may mean fewer resources for infrastructure. Expanding cash transfers may provide immediate relief while raising questions about long-term investment.
 
@@ -34,7 +34,7 @@ At its core, the project asks:
 
 ## § Policy Areas
 
-Who Benefits? explores foundational questions in:
+Who Benefits? Explores foundational questions in:
 
 - Public finance and government expenditure
 - Public policy and resource allocation
@@ -48,7 +48,7 @@ Who Benefits? explores foundational questions in:
 
 I created Who Benefits? to explore the relationship between government spending and the distribution of economic opportunity.
 
-I'm interested in how policy decisions translate into everyday experiences, particularly how public resources are prioritised, distributed and experienced by different communities.
+I'm interested in how policy decisions translate into everyday experiences, particularly how public resources are prioritised, distributed, and experienced by different communities.
 
 The project is an attempt to make abstract budgetary decisions more tangible by allowing people to interact with the choices themselves.
 
