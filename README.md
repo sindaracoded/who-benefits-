@@ -70,6 +70,7 @@ A budget tells us what a government can afford. Its priorities tell us who it ch
 
 Who Benefits? is an educational policy simulation using a hypothetical budget. Its allocations are illustrative and do not represent an actual government budget or empirical assessment of policy outcomes.
 
+
 ---
 
 𓂃 *Every budget is a statement about whose needs matter.*
